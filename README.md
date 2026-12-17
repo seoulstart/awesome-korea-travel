@@ -51,6 +51,8 @@ Also available in: [한국어](README.ko.md) · [日本語](README.ja.md) · [�
 - [WOWPASS](https://www.wowpass.io/) - All-in-one prepaid card and currency-exchange machines aimed at visitors; it tops up T-money and works in places that reject foreign cards.
 - [KT roaming and tourist SIM](https://globalroaming.kt.com/main?lang=en) - Major Korean carrier's official prepaid SIM and eSIM options for visitors.
 - [Korea SIM Cards and Phone Plans](https://seoulstart.com/guides/korea-sim-card-guide) - Prepaid SIM and eSIM options, where to buy them, and which plan fits a short trip versus a longer stay.
+- [Seoul Free WiFi (official)](https://english.seoul.go.kr/policy/smart-city/seoul-free-wifi/) - Seoul Metropolitan Government's free Wi-Fi on main streets, tourist attractions, parks, traditional markets, city buses, and bus stops, with setup steps for the encrypted SEOUL_Secure network (ID and password: seoul) and a hotspot map.
+- [Korea WiFi AutoConnect](https://koreawifi.grinda.ai/) - Free iPhone and Android app that saves Korea's public Wi-Fi networks, such as SEOUL_Secure and Public WiFi Secure, so the phone joins them on its own, and labels the buttons on Korean Wi-Fi sign-in pages in your language.
 
 ## Getting Around
 
