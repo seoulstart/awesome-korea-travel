@@ -33,6 +33,7 @@ Also available in: [한국어](README.ko.md) · [日本語](README.ja.md) · [�
 - [Korea Meteorological Administration (KMA)](https://www.kma.go.kr/neng/index.do) - Official weather and the air-quality and typhoon forecasts that shape trip timing.
 - [The Best Time to Travel in Korea](https://seoulstart.com/guides/best-time-to-visit-korea-guide) - Season-by-season breakdown of weather, crowds, cherry blossoms, foliage, and cost.
 - [Seoulstart Travel](https://seoulstart.com/travel) - Resident-framed travel hub: what to eat, where to go, what is open during holidays, festivals by season, day trips from Seoul, and neighborhood guides.
+- [Seoul Shelf](https://seoulshelf-tools.pages.dev/) - Free Korea trip planner with 270 day-by-day courses across 24 regions, transit times, estimated costs, and links that open in Naver Map, Kakao Map and Google Maps.
 
 ## Entry, K-ETA, and Visas
 
